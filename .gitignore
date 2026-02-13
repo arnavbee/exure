@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env / secrets
+.env
+.env.local
+*.pem
+
+# Logs / build
+*.log
+dist/
+build/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
